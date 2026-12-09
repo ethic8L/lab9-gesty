@@ -11,7 +11,7 @@ haptics`).
 ## Uruchomienie projektu
 1. **Sklonuj repozytorium i przejdź do katalogu projektu:**
 ```bash
-git clone <ADRES_TWOJEGO_REPO>
+git clone <ADRES_REPO>
 cd tham-lab9-gesty
 ```
 2. **Zainstaluj zależności:**
